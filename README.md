@@ -43,8 +43,15 @@
 
 <h3 align="center">Pet-проекты</h3>
 
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=w3code&repo=mobile-auto-project&theme=blueberry)](https://github.com/w3code/mobile-auto-project)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=w3code&repo=web-api-auto-project&theme=blueberry)](https://github.com/w3code/web-api-auto-project)
+<p align="center">
+<a href="https://github.com/w3code/mobile-auto-project"><img width="400" title="Mobile Wikipedia app testing" src="assets/cards/wikipedia_app.png"></a>
+</p>
+<p align="center">
+<a href="https://github.com/w3code/web-api-auto-project"><img width="400" title="PrestaShop testing" src="assets/cards/presta_shop.png"></a>
+</p>
+<p align="center">
+<a href="https://github.com/w3code/demoqa_tests"><img width="400" title="DemoQA testing" src="assets/cards/demoqa_tests.png"></a>
+</p>
 
 <h3 align="center">Github Stats</h3>
 <p align="center"><a href="https://awesome-github-stats.azurewebsites.net/index.html??cardType=github&theme=github-dark&preferLogin=true"><img  alt="w3code's GitHub Stats" src="https://awesome-github-stats.azurewebsites.net/user-stats/w3code?cardType=github&theme=github-dark&preferLogin=true"></a></p>
